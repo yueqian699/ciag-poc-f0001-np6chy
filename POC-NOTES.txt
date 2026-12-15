@@ -1,0 +1,1 @@
+Benign PoC note file created by the validation PoC. No exploit content.
